@@ -1,1 +1,1 @@
-#System architecture plan
+System architecture plan
