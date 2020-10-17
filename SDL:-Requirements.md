@@ -12,19 +12,19 @@ Auditing|Login attempts must be recorded|Logging facilities
 
 ## Threat assessment
 * Potential points of attack:
-* * To steal the uploaded images
-* * To steal user information (IP, username-password pairs etc)
+  * To steal the uploaded images
+  * To steal user information (IP, username-password pairs etc)
 * Possible attack interfaces
-* * Frontend: SQL injection, XSS attack
-* * WebAPI: sending malicious data
+  * Frontend: SQL injection, XSS attack
+  * WebAPI: sending malicious data
 * Threat agents
-* * Script kiddies
-* * CrySyS Lab
-* * Cyber crime organization
-* * State sponsored attacker groups
+  * Script kiddies
+  * CrySyS Lab
+  * Cyber crime organization
+  * State sponsored attacker groups
 * Abuse cases
-* * Users should not upload GBs of data in one request
-* * DDoS
+  * Users should not upload GBs of data in one request
+  * DDoS
 
 ## Risk assessment
 Risk|Probability|Impact
