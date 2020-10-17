@@ -1,7 +1,8 @@
-## Identify the target of evaluation
+## Target of evaluation
+![pasted image 0](https://user-images.githubusercontent.com/43880678/96346425-1b116700-109c-11eb-9d10-42af54494d65.png)
 
-## Identify security requirements and objectives
--|Security requirements|Security objective
+## Security requirements and objectives
+Aspect|Security requirements|Security objective
 -|-|-
 Confidentiality|Personal data must protected from external entities|Data encryption, access control
 Integrity|Only administrators should modify existing data|Access control
@@ -11,18 +12,22 @@ Authorization|Users must login before accessing the site|Secure service
 Auditing|Login attempts must be recorded|Logging facilities
 
 ## Threat assessment
-* Potential points of attack:
+
+### Use cases
+![pasted image 0 (1)](https://user-images.githubusercontent.com/43880678/96346431-1e0c5780-109c-11eb-8133-c502734d5d28.png)
+
+### Potential points of attack:
   * To steal the uploaded images
   * To steal user information (IP, username-password pairs etc)
-* Possible attack interfaces
+### Possible attack interfaces
   * Frontend: SQL injection, XSS attack
   * WebAPI: sending malicious data
-* Threat agents
+### Threat agents
   * Script kiddies
   * CrySyS Lab
   * Cyber crime organization
   * State sponsored attacker groups
-* Abuse cases
+### Abuse cases
   * Users should not upload GBs of data in one request
   * DDoS
 
@@ -37,7 +42,7 @@ SQL Injection|High|Critical
 XSS attack|High|Critical
 Uploading malicious files|Medium|High
 
-## Identify countermeasures
+## Countermeasures
 * Password based authentication
 * Not storing user passwords in database as plain text
 * Filter input on arrival
