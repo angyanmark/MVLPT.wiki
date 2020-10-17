@@ -3,4 +3,4 @@
 ## System architecture plan
 * [Requirements](https://github.com/angyanmark/MVLPT/wiki/SDL:-Requirements)
 * [Design](https://github.com/angyanmark/MVLPT/wiki/SDL:-Design)
-* [Test plan](https://github.com/angyanmark/MVLPT/wiki/Test-plan)
+* [Test plan](https://github.com/angyanmark/MVLPT/wiki/SDL:-Test-plan)
