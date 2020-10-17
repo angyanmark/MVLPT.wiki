@@ -2,8 +2,8 @@
  [Home](Home)	 
 
 # System architecture plan
- [SDL Requirements](SDL-Requirements)
+ [SDL requirements](SDL-Requirements)
 
- [SDL Design](SDL-Design)
+ [SDL design](SDL-Design)
 
  [Test plan](Test-plan)
