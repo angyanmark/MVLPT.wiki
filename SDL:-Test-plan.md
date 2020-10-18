@@ -1,6 +1,7 @@
 With a general approach we will use feature branches in github and protect the development branch with “minimum reviewer” and “successful build pipeline” policy. The pipeline will check every component of our program that they can be built so with that approach the development branch will be always compilable.
 
 We will also test our components with the following tools:
+
 Parser:
 * **AFL:** american fuzzy lop is a free software fuzzer that employs genetic algorithms in order to efficiently increase code coverage of the test cases
 * **Valgrind:** programming tool for memory debugging, memory leak detection, and profiling
