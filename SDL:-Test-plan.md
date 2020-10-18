@@ -16,4 +16,4 @@ Backend:
 The backend will be implemented in the ASP.NET Core framework with a REST API approach.
 * **Roslynator:** collection of 500+ analyzers, refactorings and fixes for C#
 * **Postman:** API testing tool
-* **OWASP Cheatsheat:**.NET security tips for developers
+* **OWASP Cheatsheat:** .NET security tips for developers
