@@ -122,3 +122,62 @@ Kommentek:
   * Tartalmazza egy képfájl nevét és metaadatait. Idegen kulcs mutat a képet feltöltő felhasználóra.
 * User
   * Beépített ASP.NET-es felhasználó entitás, kiegészítve a megfelelő navigation property-kkel. Tartalmazza egy felhasználó adatait.
+
+# Tesztelés
+A felhasznált harmadik féltől származó csomagoknak előtte alaposan utána néztünk és próbáltunk megbizonyosodni arról, hogy a lehető legbiztonságosabbat választjuk ki az elérhető megoldások közül. Ahol ezt nem sikerült kielégítően bizonyítani, ott saját megoldásokat alkalmaztunk inkább.
+
+## Backend
+A backend alkalmazásunk az OWASP .NET tippjeit figyelem előtt tartva készült.
+
+### Roslynator
+A backend fejlesztése közben folyamatosan figyelemmel voltunk a Roslynator által javasolt refaktorálási javaslatokra, ezzel elősegítve a kódunk minőségének megtartását és fejlesztését.
+
+### Postman
+A Postman fejlesztői eszköz segítségével minden API végpontunkat teszteltük különböző hitelesítési adatokkal így kizárva az authorizáció esetleges elmulasztását valamelyik végponton.
+
+## Frontend
+
+### ESLint + Prettier
+A frontend fejlesztése közben a kódunkat egységes szabályok szerint formáztuk a Prettier segítségével és az Angular eslint szabályokat követeltük meg minden fejlesztőtől.
+
+# Telepítési leírás
+Lásd README.md, a projekt gyökérmappájában.
+
+# A program készítése során felhasznált eszközök
+* Visual Studio 2019
+  * Felhasználás: fejlesztőkörnyezet, backend fejlesztéséhez
+* Visual Studio Code
+  * Felhasználás: fejlesztőkörnyezet, frontend fejlesztéséhez
+* Swagger UI/Swagger Codegen
+  * Felhasználás: API tesztelés és TypeScript API kliens generálása
+* Angular Material
+  * Felhasználás: UI komponens könyvtár, frontend fejlesztéshez
+* Google Dokumentumok
+  * Felhasználás: dokumentáció elkészítése
+* GitHub
+  * Felhasználás: verziókezelés
+* Postman
+  * Felhasználás: API tesztelés
+* ESLint + Prettier, Roslynator
+  * Felhasználás: Kódformázás
+* Protractor
+  * Felhasználás: E2E teszt
+
+# Összefoglalás
+Munkánk során megterveztük, implementáltuk illetve dokumentáltuk az ImageStore nevű online képtároló rendszert. Az elkészített alkalmazás segítségével CAFF kiterjesztésű képeket tárolhatunk és jeleníthetünk meg PNG formátumban.
+
+A megvalósított alkalmazás 3 rétegű architektúrát használ: adatbázis réteg, üzleti logikai réteg és felhasználói felület. Az alkalmazás az adatokat SQL adatbázisban, az erőforrásokat pedig fájlrendszerben tárolja. A grafikus felhasználói felületet az Angular keretrendszerrel valósítottuk meg. Az alkalmazás képes a felhasználók képeinek rendszerezett tárolására.
+
+Munkánk során részletes terveket készítettünk – részük jelen dokumentum tartalmát képezik – és jelentős mennyiségű implementációs munkát is végeztünk. Ennek eredményeképpen egy jól működő és megbízható alkalmazást készítettünk el, amely az elvárt alapvető igényeknek megfelel, feladatát képes ellátni.
+
+# Továbbfejlesztési lehetőségek
+Az ImageStore alkalmazással kapcsolatban számos továbbfejlesztési lehetőséget látunk.
+
+Néhány továbbfejlesztési lehetőség:
+* Felhasználókezelés bővítése:
+  * Ismerős jelölő rendszer
+  * Profilok módosíthatósága
+* Fájlkezelési lehetőségek bővítése
+  * Több metaadat támogatása, ezek automatikus kinyerése a fájlokból
+
+A fejlesztés folyamán is odafigyeltünk ezekre a továbbfejlesztési lehetőségekre és igyekeztünk olyan tervezői döntéseket hozni, amelyek segítik a program fejlesztésének folytatását.
