@@ -34,6 +34,7 @@ Felhasználók kezelése:
 * regisztráció
 * bejelentkezés
 * kijelentkezés
+
 Képek kezelése:
 * feltöltés
 * törlés
@@ -141,7 +142,7 @@ A Postman fejlesztői eszköz segítségével minden API végpontunkat tesztelt�
 A frontend fejlesztése közben a kódunkat egységes szabályok szerint formáztuk a Prettier segítségével és az Angular eslint szabályokat követeltük meg minden fejlesztőtől.
 
 # Telepítési leírás
-Lásd README.md, a projekt gyökérmappájában.
+Lásd [README.md](https://github.com/angyanmark/MVLPT/blob/main/README.md), a projekt gyökérmappájában.
 
 # A program készítése során felhasznált eszközök
 * Visual Studio 2019
